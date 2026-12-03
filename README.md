@@ -16,12 +16,12 @@ responsive columns and Outlook fallback markup.
 ## Requirements
 
 - PHP 8.3 or newer, tested on PHP 8.3, 8.4, 8.5 and 8.6.
-- `johnnyxlemonade/framework:dev-main`.
+- `johnnyxlemonade/framework:^1.0`.
 
 ## Installation
 
 ```bash
-composer require johnnyxlemonade/email-generator:dev-main
+composer require johnnyxlemonade/email-generator:^1.0
 ```
 
 Append the provider to your existing `app/Config/Providers.yaml`:
