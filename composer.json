@@ -1,6 +1,6 @@
 {
   "name": "johnnyxlemonade/email-generator",
-  "description": "A component-based HTML email generator for Lemonade Framework.",
+  "description": "Component-based, localized HTML email generation for Lemonade Framework applications.",
   "type": "library",
   "license": "Apache-2.0",
   "authors": [
