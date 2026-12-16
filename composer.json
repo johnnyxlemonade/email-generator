@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "require": {
     "php": ">=8.3",
-    "johnnyxlemonade/framework": "^1.0"
+    "johnnyxlemonade/framework": "^2.0"
   },
   "require-dev": {
     "friendsofphp/php-cs-fixer": "^3.94",

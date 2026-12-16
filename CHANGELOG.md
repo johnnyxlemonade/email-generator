@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0 - 2026-12-16
+
+### Compatibility
+
+- Updated the Lemonade Framework requirement to `^2.0` for the coordinated ecosystem release.
+
 ## 1.0.1 - 2026-12-07
 
 ### CI/CD Security
